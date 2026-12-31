@@ -121,6 +121,18 @@ Príklad: Poľnohospodár, ktorý odovzdá makovú slamu podniku separujúcemu s
 - *NS SR* [4Tdo/78/2016](https://www.nsud.sk/data/att/98b/652544.f7dac6.pdf) — 14. 12. 2016, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Tdo-78-2016.md)
   > „K takému splneniu dochádza bez potreby citácie legálnej definície omamnej látky uvedenej v § 2 ods. 1 uvedeného zákona alebo legálnej definície psychotropnej látky uvedenej v § 2 ods. 2 uvedeného zákona, ktoré do skutkovej vety nepatria. Nesplnenie schopnosti vyvolať návyk a psychickú a fyzickú závislosť ľudí charakterizovanú zmenami správania so závažnými zdravotnými a psychosociálnymi následkami (definícia omamných látok uvedená v § 2 ods. 1 zákona č. 139/1998 Z. z. o omamných a psychotropných látkach a prípravkoch v znení neskorších predpisov), respektíve schopnosti ovplyvniť stav ľudskej psychiky pôsobením na centrálny nervový systém s menej závažnými zdravotnými a psychosociálnymi následkami (definícia psychotropných látok uvedená v § 2 ods. 2 zákona č. 139/1998 Z. z. o omamných a psychotropných látkach a prípravkoch v znení neskorších predpisov) by mohlo vyplynúť z vykonaného dokazovania.“
 
+<a name="jud-sk-89ddaf13fcdf80ecc9be"></a>
+
+**Judikatúra — § 2**
+
+[Ústavný súd Slovenskej republiky · I. ÚS 426/2024 · 2024-07-24 · ECLI:SK:USSR:2024:1.US.426.2024.1](judikatura/cb99b232159e4b8420d2d5fb.md)
+
+**Relevantné odôvodnenie (bod 46)**
+
+> Skutočnosť, že išlo o omamnú látku (látku spôsobilú vyvolať účinky podľa § 2 ods. 1 zákona č. 139/1998 Z. z.) je založená na záveroch znaleckého dokazovania, kde sa uvedené skutočnosti skúmali. Ani tento právny záver najvyššieho súdu nepredstavuje zákonný exces, vybočenie z medzí príslušných zákonných ustanovení a prejav svojvoľnej aplikácie a výkladu príslušných právnych noriem, preto ich z pohľadu testu ústavnej udržateľnosti ústavný súd akceptoval.
+
+**Význam pre ustanovenie** — Ústavný súd akceptoval záver najvyššieho súdu o účinkoch omamnej látky podľa § 2 ods. 1 založený na znaleckom dokazovaní. V skutkovej vete boli uvedené druh, celková hmotnosť a hodnota zaistených látok. Ústavný súd posudzoval ústavnú udržateľnosť tohto odôvodnenia a sťažnosť odmietol ako zjavne neopodstatnenú (body 46 až 48).
+
 #### DRUHÁ ČASŤ — ZAOBCHÁDZANIE S OMAMNÝMI A PSYCHOTROPNÝMI LÁTKAMI
 
 ### § 3 — Zaraďovanie omamných látok a psychotropných látok
